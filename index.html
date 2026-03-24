@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Ashan Dhanushka | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary-container": "#5d5fef",
+            "on-primary-fixed-variant": "#2e2bc2",
+            "on-surface": "#e5e2e3",
+            "inverse-surface": "#e5e2e3",
+            "surface-container-high": "#2a2a2b",
+            "on-secondary-fixed": "#12134d",
+            "tertiary-fixed": "#ffdbc8",
+            "surface-container": "#201f20",
+            "tertiary-container": "#b65700",
+            "surface-tint": "#c1c1ff",
+            "surface-bright": "#3a393a",
+            "on-tertiary-container": "#fff6f3",
+            "on-tertiary": "#512300",
+            "on-tertiary-fixed": "#321300",
+            "on-tertiary-fixed-variant": "#743500",
+            "background": "#131314",
+            "primary": "#c1c1ff",
+            "tertiary-fixed-dim": "#ffb689",
+            "on-secondary-fixed-variant": "#3f417b",
+            "on-error-container": "#ffdad6",
+            "surface-dim": "#131314",
+            "on-background": "#e5e2e3",
+            "primary-fixed": "#e1e0ff",
+            "surface-variant": "#353436",
+            "error": "#ffb4ab",
+            "secondary-fixed": "#e1e0ff",
+            "surface-container-low": "#1c1b1c",
+            "on-error": "#690005",
+            "error-container": "#93000a",
+            "on-secondary-container": "#b2b3f5",
+            "on-primary": "#1200a9",
+            "on-surface-variant": "#c7c4d7",
+            "outline-variant": "#464555",
+            "surface-container-highest": "#353436",
+            "secondary-fixed-dim": "#c1c1ff",
+            "surface-container-lowest": "#0e0e0f",
+            "inverse-on-surface": "#313031",
+            "on-primary-fixed": "#07006c",
+            "tertiary": "#ffb689",
+            "secondary-container": "#42437e",
+            "on-secondary": "#282a63",
+            "surface": "#131314",
+            "inverse-primary": "#4849da",
+            "on-primary-container": "#faf7ff",
+            "primary-fixed-dim": "#c1c1ff",
+            "outline": "#908fa0",
+            "secondary": "#c1c1ff"
+          },
+          fontFamily: {
+            "headline": ["Inter"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          },
+          borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+        },
+      },
+    }
+  </script>
+  <style>
+    body {
+      background-color: #131314;
+      color: #e5e2e3;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+
+    .kinetic-gradient {
+      background: linear-gradient(135deg, #c1c1ff 0%, #5d5fef 100%);
+    }
+  </style>
+</head>
+
+<body class="selection:bg-primary/30 selection:text-primary">
+  <!-- TopNavBar -->
+  <nav
+    class="sticky top-0 w-full z-50 bg-zinc-950/70 backdrop-blur-xl bg-zinc-900/20 backdrop-saturate-150 shadow-xl shadow-indigo-500/5">
+    <div class="flex items-center justify-between px-8 py-5 max-w-7xl mx-auto">
+      <div
+        class="text-2xl font-black tracking-tighter text-zinc-100 dark:text-zinc-50 font-sans antialiased text-sm tracking-tighter">
+        Ashan Dhanushka
+      </div>
+      <div class="hidden md:flex items-center gap-12">
+        <a class="text-indigo-400 dark:text-indigo-300 font-bold relative after:absolute after:-bottom-2 after:left-1/2 after:-translate-x-1/2 after:w-1 after:h-1 after:bg-indigo-400 after:rounded-full font-sans antialiased text-sm tracking-tighter transition-all"
+          href="#">Home</a>
+        <a class="text-zinc-400 dark:text-zinc-500 hover:text-zinc-100 dark:hover:text-zinc-200 transition-colors font-sans antialiased text-sm tracking-tighter transition-all"
+          href="#">About</a>
+        <a class="text-zinc-400 dark:text-zinc-500 hover:text-zinc-100 dark:hover:text-zinc-200 transition-colors font-sans antialiased text-sm tracking-tighter transition-all"
+          href="#">Projects</a>
+      </div>
+      <div class="flex items-center gap-4">
+        <button id="login-button"
+          class="kinetic-gradient text-[#1200a9] font-bold px-6 py-2 rounded-full active:scale-95 duration-150 ease-in-out transition-all font-sans antialiased text-sm tracking-tighter">
+          Login
+        </button>
+        <div id="user-button"></div>
+      </div>
+    </div>
+  </nav>
+  <main>
+    <!-- Hero Section -->
+    <section class="relative min-h-[921px] flex items-center px-8 max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div class="order-2 md:order-1">
+          <span class="label-md uppercase tracking-[0.2em] font-bold text-primary mb-6 block text-sm">Portfolio
+            2024</span>
+          <h1 class="text-6xl md:text-8xl font-black tracking-[-0.04em] leading-[0.9] text-on-surface mb-8">
+            Hi, I am <br />
+            <span class="text-transparent bg-clip-text kinetic-gradient">Ashan Dhanushka</span>
+          </h1>
+          <p class="text-xl text-on-surface-variant max-w-lg mb-12 leading-relaxed">
+            Multimedia &amp; Web Tech Student. Passionate about creating visually stunning and highly functional digital
+            experiences.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <button
+              class="kinetic-gradient text-on-primary font-bold px-8 py-4 rounded-full flex items-center gap-2 group transition-all">
+              View My Work
+              <span
+                class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+        <div class="order-1 md:order-2 relative">
+          <div class="aspect-square rounded-2xl overflow-hidden bg-surface-container-high relative z-10">
+            <img alt="Ashan Dhanushka Professional Portrait"
+              class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105"
+              data-alt="Professional close-up portrait of a young South Asian creative professional in a dark studio setting with cinematic side lighting"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBe3EH0r6hiG_UnpStv0h6xfOuLbjgTDa9lR1IBtkj5XxVNFBUFoIQ7j-yIHPxaDFOYF9swSv1-oVM3kZCXjBdQS2cmJSyHFXIxRFTa47a2zVDuWaAbsyfozdpULCHRoFQ6KKZjYYr5TWF2bqj1c6oCEf5GH3VyqBsBnha-IGBLhbXU8lYuqz-o8UBd9VN5EBbrV3p_q-vl7CANsfvMLkock_xOqJxjmwIsAnSQburyav5d-trODbiIBqOnz8BpBXEyw6CkGEPw9GPM" />
+          </div>
+          <!-- Decorative Monolith Elements -->
+          <div class="absolute -top-4 -right-4 w-24 h-24 bg-primary-container/20 rounded-full blur-3xl"></div>
+          <div class="absolute -bottom-10 -left-10 w-48 h-48 bg-primary/10 rounded-full blur-[100px]"></div>
+        </div>
+      </div>
+    </section>
+    <!-- My Skills Section -->
+    <section class="py-32 px-8 bg-surface-container-low">
+      <div class="max-w-7xl mx-auto">
+        <div class="mb-20">
+          <span
+            class="label-md uppercase tracking-[0.2em] font-bold text-primary mb-4 block text-sm">Competencies</span>
+          <h2 class="text-4xl md:text-5xl font-black tracking-tighter">My Skills</h2>
+        </div>
+        <div id="skills-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="col-span-full py-8 text-center text-on-surface-variant font-bold">Loading Skills from Google
+            Sheets...</div>
+        </div>
+      </div>
+    </section>
+    <!-- Featured Projects Section -->
+    <section class="py-32 px-8">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-8">
+          <div>
+            <span class="label-md uppercase tracking-[0.2em] font-bold text-primary mb-4 block text-sm">Showcase</span>
+            <h2 class="text-4xl md:text-5xl font-black tracking-tighter">Featured Projects</h2>
+          </div>
+          <a class="text-sm font-bold uppercase tracking-widest text-primary hover:text-on-primary-fixed-variant transition-colors flex items-center gap-2"
+            href="#">
+            View Archive <span class="material-symbols-outlined text-sm">north_east</span>
+          </a>
+        </div>
+        <div id="projects-container" class="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <div class="col-span-full py-8 text-center text-on-surface-variant font-bold">Loading Projects from Google
+            Sheets...</div>
+        </div>
+      </div>
+    </section>
+    <!-- CTA / Connect -->
+    <section class="py-32 px-8">
+      <div class="max-w-7xl mx-auto text-center py-24 rounded-3xl bg-surface-container-low relative overflow-hidden">
+        <div class="absolute inset-0 kinetic-gradient opacity-5"></div>
+        <div class="relative z-10 mx-auto max-w-lg">
+          <h2 class="text-4xl md:text-6xl font-black tracking-tighter mb-8">Let's build something <br />extraordinary.
+          </h2>
+          <form id="contactForm" class="flex flex-col gap-4 text-left">
+            <input type="text" id="name" name="name" placeholder="Your Name" required
+              class="w-full px-4 py-3 rounded-xl bg-surface-container-high border border-[#464555] focus:border-[#c1c1ff] outline-none transition-colors text-[#e5e2e3]" />
+            <input type="email" id="email" name="email" placeholder="Your Email" required
+              class="w-full px-4 py-3 rounded-xl bg-surface-container-high border border-[#464555] focus:border-[#c1c1ff] outline-none transition-colors text-[#e5e2e3]" />
+            <textarea id="message" name="message" rows="4" placeholder="Your Message" required
+              class="w-full px-4 py-3 rounded-xl bg-surface-container-high border border-[#464555] focus:border-[#c1c1ff] outline-none transition-colors text-[#e5e2e3]"></textarea>
+            <button type="submit"
+              class="kinetic-gradient text-[#1200a9] font-bold px-10 py-5 rounded-xl hover:scale-105 active:scale-95 transition-all mt-4">
+              Send Message
+            </button>
+          </form>
+          <div id="formStatus" class="mt-4 hidden font-bold text-center"></div>
+          <script>
+            document.getElementById('contactForm').addEventListener('submit', async (e) => {
+              e.preventDefault();
+              const statusDiv = document.getElementById('formStatus');
+              statusDiv.style.display = 'block';
+              statusDiv.innerText = 'Sending...';
+
+              const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                message: document.getElementById('message').value
+              };
+
+              try {
+                const res = await fetch('/api/submit', {
+                  method: 'POST',
+                  headers: { 'Content-Type': 'application/json' },
+                  body: JSON.stringify(formData)
+                });
+                const result = await res.json();
+                if (result.success) {
+                  statusDiv.style.color = '#c1c1ff'; // primary
+                  statusDiv.innerText = 'Message sent to Google Sheets successfully!';
+                  document.getElementById('contactForm').reset();
+                } else {
+                  statusDiv.style.color = '#ffb4ab'; // error
+                  statusDiv.innerText = 'Error: ' + result.message;
+                }
+              } catch (error) {
+                statusDiv.style.color = '#ffb4ab';
+                statusDiv.innerText = 'Network Error. Could not reach the server.';
+              }
+            });
+          </script>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer class="w-full border-t border-zinc-900/50 bg-zinc-950 dark:bg-zinc-950">
+    <div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 max-w-7xl mx-auto gap-8">
+      <div class="text-lg font-black text-zinc-200">
+        Ashan Dhanushka
+      </div>
+      <div class="text-[10px] uppercase tracking-[0.2em] font-bold text-zinc-500">
+        © 2024 Ashan Dhanushka. All rights reserved.
+      </div>
+      <div class="flex items-center gap-8">
+        <a class="text-zinc-600 dark:text-zinc-500 hover:text-indigo-400 dark:hover:text-indigo-300 transition-all hover:-translate-y-0.5 transition-transform duration-200 text-[10px] uppercase tracking-[0.2em] font-bold"
+          href="#">
+          LinkedIn
+        </a>
+        <a class="text-zinc-600 dark:text-zinc-500 hover:text-indigo-400 dark:hover:text-indigo-300 transition-all hover:-translate-y-0.5 transition-transform duration-200 text-[10px] uppercase tracking-[0.2em] font-bold"
+          href="#">
+          GitHub
+        </a>
+        <a class="text-zinc-600 dark:text-zinc-500 hover:text-indigo-400 dark:hover:text-indigo-300 transition-all hover:-translate-y-0.5 transition-transform duration-200 text-[10px] uppercase tracking-[0.2em] font-bold"
+          href="#">
+          Dribbble
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    async function fetchPortfolioData() {
+      try {
+        const res = await fetch('/api/portfolio');
+        const result = await res.json();
+        if (!result.success) throw new Error("Failed to fetch");
+
+        const data = result.data;
+        let skillsHTML = '';
+        let projectsHTML = '';
+
+        data.forEach(item => {
+          if (item.Type === 'Skill') {
+            const tags = (item.Tags || '').split(',').map(tag => `<span class="px-2 py-1 text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-on-surface-variant rounded-sm">${tag.trim()}</span>`).join('');
+            skillsHTML += `
+                    <div class="p-8 bg-surface-container-high rounded-lg hover:bg-surface-bright transition-all group border border-outline-variant/10">
+                        <div class="w-12 h-12 rounded-sm bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-on-primary transition-all">
+                        <span class="material-symbols-outlined">${item.Icon || 'code'}</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">${item.Title}</h3>
+                        <div class="flex flex-wrap gap-2">${tags}</div>
+                    </div>`;
+          } else if (item.Type === 'Project') {
+            projectsHTML += `
+                    <div class="group cursor-pointer mb-8">
+                        <div class="relative overflow-hidden rounded-xl bg-surface-container-high aspect-[16/10] mb-8">
+                        <img alt="${item.Title}" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale hover:grayscale-0" src="${item.ImageUrl}" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+                            <span class="material-symbols-outlined text-primary text-4xl">open_in_new</span>
+                        </div>
+                        </div>
+                        <span class="label-sm uppercase tracking-widest text-primary mb-2 block font-bold text-xs">${item.Tags}</span>
+                        <h3 class="text-3xl font-black tracking-tight mb-4 group-hover:text-primary transition-colors">${item.Title}</h3>
+                        <p class="text-on-surface-variant max-w-md">${item.Description}</p>
+                    </div>`;
+          }
+        });
+
+        if (skillsHTML) document.getElementById('skills-container').innerHTML = skillsHTML;
+        else document.getElementById('skills-container').innerHTML = '<div class="col-span-full py-8 text-center text-on-surface-variant">No skills found. Add them to Portfolio Data sheet.</div>';
+
+        if (projectsHTML) document.getElementById('projects-container').innerHTML = projectsHTML;
+        else document.getElementById('projects-container').innerHTML = '<div class="col-span-full py-8 text-center text-on-surface-variant">No projects found. Add them to Portfolio Data sheet.</div>';
+
+      } catch (e) {
+        console.error(e);
+        document.getElementById('skills-container').innerHTML = '<div class="col-span-full py-8 text-center text-error border border-error rounded-md text-sm p-4">Error loading data. Did you deploy Google Apps Script and update Portfolio Data sheet columns (Type, Title, Tags, Icon, ImageUrl, Description)?</div>';
+        document.getElementById('projects-container').innerHTML = '<div class="col-span-full py-8 text-center text-error border border-error rounded-md text-sm p-4">Error loading data. Refresh the page to try again.</div>';
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', fetchPortfolioData);
+  </script>
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
